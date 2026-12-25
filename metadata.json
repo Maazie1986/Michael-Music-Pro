@@ -1,0 +1,9 @@
+{
+  "name": "Remix Michael Music Pro",
+  "description": "Steer a continuous stream of music with text prompts",
+  "requestFramePermissions": [],
+  "prompt": "",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
